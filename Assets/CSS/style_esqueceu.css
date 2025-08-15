@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root
+{
+    --black-color: #04010B;
+    --white-color: #F8F6FA;
+    --brand-color: #904AC5;
+    --font-primary: "Inter", sans-serif;
+}
+
+body
+{
+    font-family: var(--font-primary);
+    position: relative;
+    background: url(../Images/background.png) no-repeat -50% 50% / 70%, var(--black-color);
+    color: var(--white-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.navbar
+{
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 32px;
+    top: 0;
+}
+
+.wrapper_navbar_form
+{
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    height: fit-content;
+}
+
+.wrapper_navbar_form input
+{
+    background-color: transparent;
+    border: 1px solid var(--brand-color);
+    padding: 16px 24px;
+    color: var(--brand-color);
+    border-radius: 8px;
+}
+
+.wrapper_navbar_form input::placeholder
+{
+    color: var(--brand-color);
+}
+
+.wrapper_navbar_form input[type="submit"]
+{
+    background-color: var(--brand-color);
+    color: var(--white-color);
+    font-weight: 600;
+}
+
+.wrapper_navbar_form a
+{
+    color: #49c2ff;
+    font-size: 1rem;
+}
+
+.container
+{
+    width: 50%;
+    background-color: hsl(from var(--black-color) h s l / 0.5);
+    backdrop-filter: blur(10px);
+    border-radius: 32px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    color: var(--brand-color);
+}
+
+.container h1
+{
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.container hr
+{
+    width: 100%;
+    height: 1px;
+    background-color: var(--brand-color);
+}
+
+.container label
+{
+    font-size: 1.5rem;
+    font-weight: 400;
+    text-align: justify;
+    color: var(--white-color);
+}
+
+.container input[type="text"]
+{
+    font-size: 1.5rem;
+    padding: 16px;
+    background-color: transparent;
+    border: 1px solid var(--brand-color);
+    border-radius: 8px;
+}
+
+input::placeholder
+{
+    color: var(--brand-color);
+    font-weight: bold;
+}
+
+.container input[type="submit"]
+{
+    background-color: var(--brand-color);
+    padding: 16px;
+    border-radius: 8px;
+    color: var(--white-color);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.wrapper_buttons
+{
+    display: flex;
+    gap: 16px;
+    justify-content: end;
+    width: 100%;
+}

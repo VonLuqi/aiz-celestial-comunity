@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root
+{
+    --black-color: #04010B;
+    --white-color: #F8F6FA;
+    --brand-color: #904AC5;
+    --font-primary: "Inter", sans-serif;
+}
+
+body
+{
+    font-family: var(--font-primary);
+    position: relative;
+    background: url(../Images/background.png) no-repeat center / 60%, var(--black-color);
+    color: var(--white-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo
+{
+    position: absolute;
+    left: 32px;
+    top: 32px;
+}
+
+.container
+{
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+}
+
+.div_1
+{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 467px;
+    gap: 16px;
+    height: fit-content;
+}
+
+.div_1 img
+{
+    position: absolute;
+    right: -10%;
+    top: -50%;
+}
+
+.div_1 h1
+{
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-transform: capitalize;
+    width: 75%;
+}
+
+.div_1 p
+{
+    font-size: 1.5rem;
+    font-weight: 300;
+    text-align: justify;
+}
+
+.div_2
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    width: 467px;
+    height: fit-content;
+    padding: 24px;
+    background-color: hsl(from var(--black-color) h s l / 0.50
+);
+    backdrop-filter: blur(10px);
+    border-radius: 32px;
+}
+
+input
+{
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.5rem;
+    border: 1px solid var(--brand-color);
+    border-radius: 8px;
+    background-color: transparent;
+    color: var(--brand-color);
+}
+
+input::placeholder
+{
+    color: var(--brand-color);
+    font-weight: bold;
+}
+
+input[type="submit"]
+{
+    background-color: var(--brand-color);
+    color: var(--white-color);
+    cursor: pointer;
+    font-weight: 700;
+    border: none;
+}
+
+.div_2 a
+{
+    color: #49c2ff;
+    font-size: 1rem;
+}
+
+.div_2 hr
+{
+    height: 1px;
+    background-color: #BEBEBE;
+    width: 100%;
+}
+
+.div_2 .criarNova
+{
+    background-color: var(--brand-color);
+    color: var(--white-color);
+    padding: 16px 24px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 700;
+    width: fit-content;
+}

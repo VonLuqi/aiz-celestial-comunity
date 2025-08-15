@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crie uma conta!</title>
+    <link rel="stylesheet" href="./Assets/CSS/_reset.css">
+    <link rel="stylesheet" href="./Assets/CSS/style_criarConta.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="./index.html"><img src="./Assets/Images/logo.svg" alt="" class="logo"></a>
+    </nav>
+    <form action="" class="container">
+        <h1>Crie uma <span value="nova">nova</span> conta!</h1>
+        <p>É rápido e fácil</p>
+        <hr>
+        <div class="container_form">
+            <div class="wrapper_nome">
+                <input type="text" placeholder="Nome">
+                <input type="text" placeholder="Sobrenome">
+            </div>
+            <div class="wrapper_nascimento">
+                <label for="" class="first">Data de Nascimento</label>
+                <div class="wrapper_selects_data">
+                    <select name="" id="">
+                        <option value="0" hidden selected>Dia</option>
+                    </select>
+                    <select name="" id="">
+                        <option value="0" hidden selected>Mês</option>
+                    </select>
+                    <select name="" id="">
+                        <option value="0" hidden selected>Ano</option>
+                    </select>
+                </div>
+            </div>
+            <div class="wrapper_nascimento">
+                <label class="first" for="">Gênero</label>
+                <div class="wrapper_selects_data">
+                    <div class="wrapper_option_genero">
+                        <label for="fem">Feminino</label><input type="radio" id="fem" name="genero">
+                    </div>
+                    <div class="wrapper_option_genero">
+                        <label for="mas">Masculino</label><input type="radio" id="mas" name="genero">
+                    </div>
+                    <div class="wrapper_option_genero">
+                        <label for="other">Personalizado</label><input type="radio" id="other" name="genero">
+                    </div>
+                </div>
+            </div>
+            <input type="text" placeholder="Celular ou email">
+            <input type="text" placeholder="Nova senha">
+            <p class="desc">As pessoas que usam nosso serviço podem ter carregado suas informações de contato no Aiz Celestial’s Comunity. <span>Saiba mais.</span></p>
+            <p class="desc">Ao clicar em Cadastre-se, você concorda com nossos <span>Termos</span>, <span>Políticas de Privacidade</span> e <span>Política de Cookies</span>. Você poderá receber notificações por SMS e cancelar isso quando quiser.</p>
+            <input type="submit" value="Cadastre-se">
+            <a href="./index.html">Já tem uma conta?</a>
+        </div>
+    </form>
+</body>
+</html>
