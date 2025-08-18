@@ -174,17 +174,16 @@ input::placeholder
     appearance: none;
     border: 2px solid var(--brand-color);
     border-radius: 50%;
-    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .wrapper_option_genero input::after
 {
     content: '';
-    position: absolute;
-    width: 80%;
-    height: 80%;
-    left: 1.893px;
-    top: 1.893px;
+    width: 75%;
+    height: 75%;
     background-color: var(--brand-color);
     border-radius: 50%;
     transform: scale(0);
