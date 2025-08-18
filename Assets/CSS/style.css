@@ -12,7 +12,7 @@ body
 {
     font-family: var(--font-primary);
     position: relative;
-    background: url(../Images/background.png) no-repeat center / 60%, var(--black-color);
+    background: url(../Images/background.png) no-repeat 90% center / 50%, var(--black-color);
     color: var(--white-color);
     display: flex;
     align-items: center;
@@ -29,6 +29,7 @@ body
 .container
 {
     width: 80%;
+    max-width: 1200px;
     display: flex;
     justify-content: space-between;
     align-items: center;
